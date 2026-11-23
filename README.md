@@ -12,22 +12,27 @@
   <!-- Social Media and Contact Information Badge -->
   <p align="center">
     <a href="https://github.com/xiexqian-stack"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-    <a href="mailto:your_email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+    <a href="mailto:xiexqian@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   </p>
 
 </div>
 
 ---
 
-### ⚡ About Me 
+### ⚡ About Me
 
-```text
-┌────────────────────────────────────────────────────────────────────────┐
-│                                                                        │
-│  ▸ The smallest component bearing human progress.                      │
-│  ▸ 🛠️ Commonly used stacks：TypeScript / Python / React
-                                / Next.js / Supabase                      │
-│  ▸ 💡 Core Principle: Reject empty, grandiose, and clichéd rhetoric;
-    cut straight to the essence and system effectiveness.                │
-│                                                                        │
-└────────────────────────────────────────────────────────────────────────┘
+- The smallest component bearing human progress.
+- **Stack:** TypeScript / Python / React / Next.js / Supabase
+- **Principle:** Reject empty, grandiose, and clichéd rhetoric; cut straight to the essence and system effectiveness.
+
+---
+
+### 🌱 Open Source Contributions
+
+| Project | Contribution | Status |
+| --- | --- | --- |
+| [recharts/recharts](https://github.com/recharts/recharts) | [#8191 — perf: stabilize array props in AreaRevealShape](https://github.com/recharts/recharts/pull/8191) | ✅ Merged |
+| [date-fns/date-fns](https://github.com/date-fns/date-fns) | [#4468 — fix: fractional interval steps](https://github.com/date-fns/date-fns/pull/4468) | 🟡 Open |
+| [simonw/sqlite-utils](https://github.com/simonw/sqlite-utils) | [#937 — fix: --truncate for empty inserts](https://github.com/simonw/sqlite-utils/pull/937) | 🟡 Open |
+
+Small, test-backed fixes in active open-source projects.
